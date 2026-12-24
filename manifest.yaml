@@ -1,0 +1,50 @@
+kind: module
+package:
+  name: mcuboot
+  version: 0.1.0
+  vendor: Telink
+  description: Telink port of MCUboot
+  sdk: ^0.4.2
+module:
+  module_dir: mcuboot
+integrity:
+  .gitignore: 546a453ef564e80e002766591dc695b6ff0001827054f542a0b0fe96b86e295e
+  CMakeLists.txt: 15f83b82feb126d9ad26da9be3d67c3fe2973f4ab6ba88e87b92f9a301aba147
+  include/tlk_mcuboot.h: 386557545387ef7626bc9388395706436c8dc30c588980a7e8f60be2af807f66
+  include/tlk_mcuboot_recovery.h: 04498880c9736c9be9be796a6c5d65f93a46262ca90b5b18d447ae331b3f7eb0
+  Kconfig: 73e14957ce3e5346697cd1bbd4b40a0ce8a3e13f71b3f67f535aa1af380009b0
+  port/base64.c: c12fadbe5fb71d6ada90776f196ef2b427bc10a340a9f61d4124a2a789ef2cf8
+  port/crc16.c: 275163160a25679eaa543aa31986ca42ac887c2c46d532945ddbb8a251d9c8d4
+  port/flash_map_backend.c: 8c2d52f550eed493db620a7d606d417a6a338f0d354e98105037da9815356784
+  port/include/base64/base64.h: a17a723db7937d567f702f36e85732cb09028c015dc855852c5d18f6d0601892
+  port/include/bsp/bsp.h: 975d9580710f32f5e3be2e9dd3569aba63332408c405606bd34ea6a038743ff2
+  port/include/crc/crc16.h: 57f7537e5498bb8486acc42ad7b641921eed7cd191ae88c38f73a1446c38d9fa
+  port/include/flash_map_backend/flash_map_backend.h: 14b1e56a05dda233b05dcbfb69ca882e4f031efebb37b42f0f454c91d4bf9ff7
+  port/include/hal/hal_flash.h: 1aee2787c71b1417cc8e49b4b15dd4569cad0dd75e4cfe16dd16432fc8ce35a7
+  port/include/hal/hal_system.h: d55d3ac29bb0e4d5092db93e008221de12df3531f36b25ff8b869535c53f811a
+  port/include/mbedtls/ecdsa.h: 5a8164176cb7ae80da6955ad7a05f119440dcfbc9e5d16e6efe098859d15a0b4
+  port/include/mcuboot_config/mcuboot_config.h: a9c47f93ebe55908d17ed8309e7dcba97295f54dc095efba9e6f8c78e34fa368
+  port/include/mcuboot_config/mcuboot_logging.h: 8e77b83c83fb36f4dca8ea5c6d5cea2634233f81e1770ca94c3558885e3287a6
+  port/include/os/endian.h: 525ff85e4d819498ecd23255aca22892b767d03798966b985bf4a28e8455ee8d
+  port/include/os/os.h: 8805256cd7491b748a23927e381b4f18b733273c619fae4128d0aaa2c4bdcf48
+  port/include/os/os_cputime.h: 841bb14abaaa496d2a8274e17b1926bc846953a68879bfe1d05a5da2fe72b4c8
+  port/include/os/os_malloc.h: 2435b7c07149e95a0c383d5b1a3d48700955e0c4b8f45da7971bd1e83cdb15ef
+  port/include/sysflash/sysflash.h: b83510f1bb3e3b337c9994b3a3422f7974bb8fdc4f6cd95d9060ef0ae3c0afbf
+  port/include/tlk_mcuboot_boot_init.h: 840d7dec79a8bb99be2f321704d9091cd1d922fb65143e2ad1487fe3314f782b
+  port/include/tlk_mcuboot_msc_boot_disk.h: bd84ecce23147f398377f000845fc54908a8dc6962174dbdc1325b6a150f270d
+  port/include/tlk_mcuboot_uart_boot_serial.h: 8cf71005683be151d5d51391e46d52e251f3ed97a290f2eccbe3bb42504d8f54
+  port/include/tlk_mcuboot_usb_boot_serial.h: a4eede3c6e602068b1acb3c772a5f1d05d5ded7c6548605a85ba7d49e556feb2
+  port/tlk_mcuboot_boot_init.c: aea90d30855ebdfa2a73a10f21dd356eaed3b13f7388fd8ecd3875af357c0c38
+  port/tlk_mcuboot_keys.c: 3076ad1bfbb498183fda89679765486b7cd3a5047cf7f70cde0315082b019d52
+  port/tlk_mcuboot_msc_boot_disk.c: e6f90a2b3b36fa4af324ccb70f7c19412bda2d054c5839b10d72043b4d05f63c
+  port/tlk_mcuboot_recovery_request.c: c32a133b7eb8274b28816c2581ed62770d21b456604fe23d3bc1e862740e08c1
+  port/tlk_mcuboot_uart_boot_serial.c: f46a6a7e32079e4615d850063fa8f95661e571e22bd2eef0b7921de8740ace20
+  port/tlk_mcuboot_usb_boot_serial.c: d2fbd1561657fb74ef15ea3a3a220ba97a335eb4d0157b30e4c0a1ace9373366
+  src/tlk_mcuboot.c: 15067c70853164745786c67c1aa5518e2d9fd63dad2dc18ad4cac6d8a9dbdc52
+  src/tlk_mcuboot_recovery.c: 2a1d63c52bc9c924692f38afeec6be2a748159848a14a8815228c655aa662ff6
+dependencies:
+  mbedtls: ^0.1.1
+  upstream:
+    git: https://github.com/telink-semi/mcuboot.git
+    rev: 346f7374ff4467e40b5594658f8ac67a5e9813c9
+    path: repo
